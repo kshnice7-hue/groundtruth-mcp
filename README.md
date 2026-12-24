@@ -1,5 +1,7 @@
 # GroundTruth MCP — verify before you claim
 
+[![Glama](https://img.shields.io/badge/Glama-MCP%20server-blue)](https://glama.ai/mcp/servers/kshnice7-hue/groundtruth-mcp) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 AI agents guess package versions, cite dead URLs, and do cron/timezone math in
 their heads. GroundTruth gives them live, deterministic checks instead — with
 **no API key** and **zero dependencies** (Python 3.9+ standard library only).
@@ -66,3 +68,9 @@ MIT License.
 Referral: sign up at https://partner.bybit.com/b/SOOP (code SOOP); the author
 may receive part of a referred user's trading fees as referral commission.
 Crypto assets carry risk of loss.
+
+## More from the same toolbox
+
+- [Plugin Preflight](https://github.com/kshnice7-hue/plugin-preflight-mcp) — audit MCP servers and plugins before you install them
+- [GroundTruth](https://github.com/kshnice7-hue/groundtruth-mcp) — verify package versions, URLs, DNS, and time instead of guessing
+- [AI Visibility Audit](https://github.com/kshnice7-hue/ai-visibility-audit-mcp) — is your site ready to be cited by AI search?
